@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>EDGAR Banner Options | David Brecht</title>
+<link rel="icon" href="../assets/deployment/common/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+<style>
+.banner-options { padding-top: 0; }
+.options-intro { padding-block: 32px 20px; }
+.options-intro p { margin-top: 8px; color: var(--muted); }
+.options-links { display: flex; gap: 24px; margin-top: 16px; }
+.option-label { padding-block: 28px 16px; }
+.option-label h2 { font-size: 22px; font-weight: 500; }
+.option-label p { margin-top: 6px; font-size: 16px; color: var(--muted); }
+.banner-options .project-banner { position: relative; top: auto; }
+.banner-options .banner-photo--left {
+  width: var(--camera-panel);
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 55%;
+}
+.banner-options .banner-photo--right {
+  width: var(--rviz-panel);
+  object-position: center;
+}
+.banner-options .banner-seam {
+  display: block;
+  background: linear-gradient(120deg, transparent calc(var(--merge) - 7%), rgba(27, 54, 77, .7) var(--merge), transparent calc(var(--merge) + 7%));
+}
+.option-a { --camera-panel: 54%; --rviz-panel: 62%; --merge: 46%; }
+.option-b { --camera-panel: 63%; --rviz-panel: 53%; --merge: 54.5%; }
+.option-c { --camera-panel: 68%; --rviz-panel: 48%; --merge: 59.5%; }
+@media (max-width: 760px) {
+  .banner-options .banner-photos { height: 280px; aspect-ratio: auto; }
+  .banner-options .banner-photo--right, .banner-options .banner-seam { display: block; }
+}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="topbar"><div class="container topbar-inner"><a class="site-name" href="../">David Brecht</a><nav aria-label="Main navigation"><a class="nav-link" href="collaborative-planning.html">Back to EDGAR</a></nav></div></div></header>
+<main class="banner-options">
+<div class="container options-intro"><h1>EDGAR banner options</h1><p>All three options use the KIT banner’s 120° image mask and navy blend. Only the panel widths and blend position differ. Camera images fill their panels, as in KIT.</p><nav class="options-links" aria-label="Banner options"><a href="#option-a">Option A</a><a href="#option-b">Option B</a><a href="#option-c">Option C</a></nav></div>
+<section id="option-a" aria-labelledby="label-a">
+<div class="container option-label"><h2 id="label-a">A — Earlier merge</h2><p>Blend centred at 46% of the banner width, leaving more room for RViz.</p></div>
+<figure class="project-banner option-a">
+<div class="banner-photos">
+<img class="banner-photo banner-photo--left" src="../assets/deployment/edgar_collaborative_planning/simulation_scenario_screenshot_frontcenter.jpg" width="1600" height="978" alt="Front camera screenshot of the simulated blocking vehicle.">
+<img class="banner-photo banner-photo--right" src="../assets/deployment/edgar_collaborative_planning/simulation_scenario_screenshot_rviz.jpg" width="1600" height="657" alt="RViz with proposed paths around the blocking vehicle.">
+<span class="banner-seam" aria-hidden="true"></span>
+</div>
+<div class="banner-frame container"><figcaption><h1>Collaborative Planning for Autonomous Vehicles</h1><p>Helping your AV to get unstuck 2.0</p></figcaption></div>
+</figure>
+</section>
+<section id="option-b" aria-labelledby="label-b">
+<div class="container option-label"><h2 id="label-b">B — KIT proportions</h2><p>The same panel proportions and blend position as KIT: the navy seam is centred at 54.5%.</p></div>
+<figure class="project-banner option-b">
+<div class="banner-photos">
+<img class="banner-photo banner-photo--left" src="../assets/deployment/edgar_collaborative_planning/simulation_scenario_screenshot_frontcenter.jpg" width="1600" height="978" alt="Front camera screenshot of the simulated blocking vehicle.">
+<img class="banner-photo banner-photo--right" src="../assets/deployment/edgar_collaborative_planning/simulation_scenario_screenshot_rviz.jpg" width="1600" height="657" alt="RViz with proposed paths around the blocking vehicle.">
+<span class="banner-seam" aria-hidden="true"></span>
+</div>
+<div class="banner-frame container"><figcaption><h1>Collaborative Planning for Autonomous Vehicles</h1><p>Helping your AV to get unstuck 2.0</p></figcaption></div>
+</figure>
+</section>
+<section id="option-c" aria-labelledby="label-c">
+<div class="container option-label"><h2 id="label-c">C — Later merge</h2><p>Blend centred at 59.5%, giving the camera side more space before RViz fades in.</p></div>
+<figure class="project-banner option-c">
+<div class="banner-photos">
+<img class="banner-photo banner-photo--left" src="../assets/deployment/edgar_collaborative_planning/simulation_scenario_screenshot_frontcenter.jpg" width="1600" height="978" alt="Front camera screenshot of the simulated blocking vehicle.">
+<img class="banner-photo banner-photo--right" src="../assets/deployment/edgar_collaborative_planning/simulation_scenario_screenshot_rviz.jpg" width="1600" height="657" alt="RViz with proposed paths around the blocking vehicle.">
+<span class="banner-seam" aria-hidden="true"></span>
+</div>
+<div class="banner-frame container"><figcaption><h1>Collaborative Planning for Autonomous Vehicles</h1><p>Helping your AV to get unstuck 2.0</p></figcaption></div>
+</figure>
+</section>
+</main>
+<footer class="site-footer container"><small>© David Brecht</small></footer>
+</body>
+</html>

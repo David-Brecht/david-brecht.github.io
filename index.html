@@ -46,23 +46,28 @@
     <main id="projects" class="container" tabindex="-1" aria-label="Projects">
       <div class="project-grid">
         <article class="project-card" aria-labelledby="drivable-space-title">
-          <figure class="project-figure">
-            <img src="assets/deployment/kit_drivable_space/title_page.jpeg" width="2460" height="1519" alt="Remote operator at the teleoperation workstation, with camera views and a map of the drivable space.">
-          </figure>
+          <a class="project-image-link" href="projects/drivable-space-adaption.html" aria-labelledby="drivable-space-title">
+            <figure class="project-figure">
+              <img src="assets/deployment/kit_drivable_space/title_page.jpeg" width="2460" height="1519" alt="Remote operator at the teleoperation workstation, with camera views and a map of the drivable space.">
+            </figure>
+          </a>
           <div class="project-copy">
             <h3 id="drivable-space-title">Drivable Space Adaption for Autonomous Vehicles</h3>
-            <p>A remote operator adjusts the drivable space used by an existing optimisation-based motion planner, enabling it to find a trajectory around an obstruction. Implemented and demonstrated on KIT’s automated vehicle.</p>
+            <p>A remote operator adjusts the drivable space used by an optimisation-based motion planner, enabling it to find a trajectory around an obstruction or release stop lines.</p>
             <a class="read-more" href="projects/drivable-space-adaption.html" aria-describedby="drivable-space-title">Read more →</a>
           </div>
         </article>
 
         <article class="project-card" aria-labelledby="collaborative-planning-title">
-          <figure class="project-figure">
-            <img src="assets/deployment/edgar_collaborative_planning/title_page.jpg" width="1600" height="996" alt="Planner visualisation of the EDGAR vehicle at a junction, with a proposed path around an obstruction.">
-          </figure>
+          <a class="project-image-link" href="projects/collaborative-planning.html" aria-labelledby="collaborative-planning-title">
+            <figure class="project-figure project-figure--edgar">
+              <img src="assets/deployment/edgar_collaborative_planning/simulation_scenario_screenshot_rviz.jpg" width="1600" height="657" alt="Simulation in RViz: candidate paths around a vehicle blocking the lane near a roundabout.">
+              <img class="project-camera-inset" src="assets/deployment/edgar_collaborative_planning/simulation_scenario_screenshot_frontcenter.jpg" width="1600" height="978" alt="Front camera view of the same simulation scene.">
+            </figure>
+          </a>
           <div class="project-copy">
             <h3 id="collaborative-planning-title">Collaborative Planning for Autonomous Vehicles</h3>
-            <p>When the nominal planner cannot find a viable path, a remote operator can select an alternative proposed by an A*-based free-space planner. Developed for EDGAR and deployed on the real vehicle.</p>
+            <p>An extension of the work on drivable space adaption. This system introduces a free-space planner to provide paths in cases where the normal planner cannot find a solution.</p>
             <a class="read-more" href="projects/collaborative-planning.html" aria-describedby="collaborative-planning-title">Read more →</a>
           </div>
         </article>

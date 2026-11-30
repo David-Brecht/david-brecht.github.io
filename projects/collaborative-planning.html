@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="When the nominal planner cannot find a viable path, a remote operator can select an alternative proposed by an A*-based free-space planner. Developed for EDGAR and deployed on the real vehicle.">
+    <meta name="description" content="Collaborative planning for autonomous vehicles: a remote operator selects path proposals from a free-space planner integrated with Autoware.">
     <meta name="theme-color" content="#00335c">
     <title>Collaborative Planning | David Brecht</title>
     <link rel="icon" href="../assets/deployment/common/favicon.svg" type="image/svg+xml">
@@ -23,14 +23,17 @@
       </div>
     </header>
 
-    <main id="content" class="project-page" tabindex="-1">
-      <figure class="project-banner">
+    <main id="content" class="project-page project-page--edgar" tabindex="-1">
+      <figure class="project-banner project-banner--edgar">
         <div class="banner-photos">
-          <img class="banner-photo banner-photo--single" src="../assets/deployment/edgar_collaborative_planning/title_page.jpg" width="1600" height="996" alt="Planner visualisation of the EDGAR vehicle at a junction, with a proposed path around an obstruction.">
+          <img class="banner-photo banner-photo--left" src="../assets/deployment/edgar_collaborative_planning/simulation_scenario_screenshot_frontcenter.jpg" width="1600" height="978" alt="Front camera view in simulation: a vehicle blocks the lane before a roundabout.">
+          <img class="banner-photo banner-photo--right" src="../assets/deployment/edgar_collaborative_planning/simulation_scenario_screenshot_rviz.jpg" width="1600" height="657" alt="The same scene in RViz, with candidate paths around the blocking vehicle.">
+          <span class="banner-seam" aria-hidden="true"></span>
         </div>
         <div class="banner-frame container">
           <figcaption>
             <h1>Collaborative Planning for Autonomous Vehicles</h1>
+            <p>Helping your AV to get unstuck 2.0</p>
           </figcaption>
         </div>
       </figure>
@@ -41,8 +44,35 @@
         <a class="back-link" href="../#projects">← All projects</a>
       </nav>
       <div class="project-body">
-        <!-- Content to follow. -->
+        <p>This system introduces a free-space planner to provide paths in cases where the normal planner cannot find a solution. Such a scenario can be seen in the figure below.</p>
+
+        <figure class="edgar-scenario">
+          <img src="../assets/deployment/edgar_collaborative_planning/edgar_disengagement.jpg" width="1520" height="849" loading="lazy" alt="EDGAR behind a truck blocking its lane in Munich, with a LiDAR view of the scene inset.">
+          <figcaption>Scenario encountered on an autonomous ride with EDGAR in Munich.</figcaption>
+        </figure>
+
+        <p>Compared with <a href="drivable-space-adaption.html">drivable space adaption</a>, this system allows the remote operator to directly choose a path proposal instead of having to manually adapt the drivable area, resulting in faster interactions. The system is integrated with the open-source software stack Autoware.</p>
+
+        <h2 id="demonstration">System Demonstration</h2>
+        <h3 class="demonstration-label" id="simulation">Simulation</h3>
+        <div class="video" data-youtube-id="edoS2thdVhA">
+          <a class="video-poster" href="https://www.youtube.com/watch?v=edoS2thdVhA" aria-label="Play video: Collaborative Planning simulation demonstration (opens YouTube)">
+            <img src="../assets/deployment/edgar_collaborative_planning/edgar_collaborative_planning_v7_thumbnail.jpg" width="1520" height="855" loading="lazy" alt="Collaborative Planning — Remote Assistance for Autonomous Vehicles.">
+            <span class="play-button" aria-hidden="true"></span>
+            <span class="video-hint">Playing the video loads it from YouTube.</span>
+          </a>
+        </div>
+        <h3 class="demonstration-label" id="real-vehicle">Real Vehicle</h3>
+        <p class="demonstration-note">Will be added shortly.</p>
       </div>
+      <nav class="toc" aria-label="On this page">
+        <p class="toc-title">On this page</p>
+        <ol>
+          <li><a href="#demonstration">System Demonstration</a></li>
+          <li><a href="#simulation">Simulation</a></li>
+          <li><a href="#real-vehicle">Real Vehicle</a></li>
+        </ol>
+      </nav>
       </div>
       </div>
     </main>
@@ -50,6 +80,8 @@
     <footer class="site-footer container">
       <small>© David Brecht</small>
     </footer>
+    <script src="../video.js"></script>
+    <script src="../toc.js"></script>
     <script src="../banner.js"></script>
   </body>
 </html>

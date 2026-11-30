@@ -50,7 +50,7 @@
       </nav>
       <div class="project-body">
         <p>Autonomous vehicles rely on remote assistance via teleoperation to solve edge cases.</p>
-        <p>In the system presented here, a remote operator adjusts the drivable space used by an optimisation-based motion planner, enabling it to find a trajectory around an obstruction or release stoplines.</p>
+        <p>In the system presented here, a remote operator adjusts the drivable space used by an optimisation-based motion planner, enabling it to find a trajectory around an obstruction or release stop lines.</p>
 
         <h2 id="blocking-object">Blocking Object in Lane</h2>
 
@@ -66,11 +66,11 @@
         <div class="gallery" role="region" aria-label="Blocking object in lane: plots" tabindex="0">
           <figure>
             <img src="../assets/deployment/kit_drivable_space/results/fig_pub_example_obstacle.jpg" width="1600" height="746" loading="lazy" alt="Top-down view of an obstacle episode: the operator polygon extends the drivable area into the adjacent lane, and the selected trajectory passes the obstacle.">
-            <figcaption>The operator draws a polygon that extends the drivable area across the solid centre line into the adjacent lane. The automation merges it into its corridor, and the motion planner finds a trajectory around the obstacle. Across all 36 obstacle episodes, the operator polygons covered between 108 and 156 m², yet the planned paths were nearly identical and kept 1.41–1.59 m from the obstacle.</figcaption>
+            <figcaption>The operator extends the drivable area into the adjacent lane. The motion planner uses the updated corridor to find a trajectory around the obstacle.</figcaption>
           </figure>
           <figure>
             <img src="../assets/deployment/kit_drivable_space/results/fig_velocity_obstacle.jpg" width="1600" height="573" loading="lazy" alt="Vehicle speed over time for an obstacle episode, with the phases from handover to the remote operator until handover back to the automation shaded.">
-            <figcaption>The vehicle stands still while the operator assesses the scene, draws the polygon and reviews the proposal; these steps take up most of the 60 s from request to handover. Planning itself takes 0.3 s. After the confirmation, the vehicle starts within 1.7 s, passes the obstacle at about 12 km/h, and the automation continues without stopping. <small class="figure-note">This was presented to visitors of the autotech.agil project, and the system was explained to them during the interaction. Real interaction is therefore expected to be much faster.</small></figcaption>
+            <figcaption>The vehicle remains stationary during assessment, input and review. Operator interaction accounts for most of the time; trajectory planning is brief, and the vehicle resumes after confirmation. <small class="figure-note">This was presented to visitors at the autotech.agil project. The system was explained during the interaction; real interaction is therefore expected to be much faster.</small></figcaption>
           </figure>
         </div>
         <div class="gallery-nav" hidden>
@@ -93,11 +93,11 @@
         <div class="gallery" role="region" aria-label="Covered traffic light: plots" tabindex="0">
           <figure>
             <img src="../assets/deployment/kit_drivable_space/results/fig_pub_example_traffic_light.jpg" width="1600" height="748" loading="lazy" alt="Top-down view of a traffic-light episode: the operator moves the stop line beyond the intersection, and the selected trajectory turns through it.">
-            <figcaption>The operator moves the virtual stop line beyond the intersection, which releases the blocked lane section for planning, and the vehicle turns through the intersection. At this site, operators placed the new stop line 25.5–34.3 m beyond the original one. Since the proposals are only about 24 m long, the exact placement does not change the manoeuvre.</figcaption>
+            <figcaption>The operator moves the virtual stop line beyond the intersection, releasing the blocked lane section for planning. The resulting trajectory takes the vehicle through the intersection.</figcaption>
           </figure>
           <figure>
             <img src="../assets/deployment/kit_drivable_space/results/fig_velocity_traffic_light.jpg" width="1600" height="573" loading="lazy" alt="Vehicle speed over time for a traffic-light episode, with the phases from handover to the remote operator until handover back to the automation shaded.">
-            <figcaption>As with the obstacle, the operator steps fill most of the 62 s from request to handover while the vehicle stands still, and planning takes 0.2 s. The vehicle crosses the intersection at up to about 13 km/h and accelerates further once the automation has taken over again. <small class="figure-note">This was presented to visitors of the autotech.agil project, and the system was explained to them during the interaction. Real interaction is therefore expected to be much faster.</small></figcaption>
+            <figcaption>The vehicle waits while the operator modifies the stop line and reviews the proposal. It crosses the intersection after confirmation and accelerates further once autonomous operation resumes. <small class="figure-note">This was presented to visitors at the autotech.agil project. The system was explained during the interaction; real interaction is therefore expected to be much faster.</small></figcaption>
           </figure>
         </div>
         <div class="gallery-nav" hidden>
@@ -107,8 +107,8 @@
         </div>
 
         <h2 id="project">Deep Dive into the Project</h2>
-        <p>Remote operation is used in robotics and autonomous driving to resolve, through human intervention, edge cases that the automation cannot solve on its own. In this project, rather than controlling the vehicle directly via steering wheel and pedals, the remote operator interacts with the motion planning module to resolve edge cases that originate in planning.</p>
-        <p>Both use cases were presented to the public at the autotech.agil final event. In 32 runs, both use cases were demonstrated to visitors. This page shows one exemplary run for each use case.</p>
+        <p>Remote operation is used in robotics and autonomous driving to resolve edge cases that autonomy cannot solve on its own through human support. In this project, rather than directly controlling the vehicle via steering wheel and pedals, the remote operator directly interacts with the motion planning module to resolve edge cases that originate in planning.</p>
+        <p>Both use cases shown here were presented to the public at the autotech.agil final event. In 32 runs, both use cases were demonstrated to visitors. This page shows one exemplary run for each use case.</p>
 
         <h2 id="further-reading">Further Reading</h2>
         <div class="paper">
